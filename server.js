@@ -231,7 +231,7 @@ app.get('/', (req, res) => {
                 <p class="desc">Факти про Олександра</p>
             </div>
             
-            <div>
+            <div class="module">
                 <div class="module-top"><span class="dot"></span><span class="method">GET</span></div>
                 <a class="path" href="/api/karina">/api/karina</a>
                 <p class="desc">Факты про Карину</p>
